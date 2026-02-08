@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-02-08T11:24:25",
+  "artifact": "artifacts/flight_price_model.joblib",
+  "target": "price",
+  "expected_features": [
+    "airline",
+    "source_city",
+    "departure_time",
+    "arrival_time",
+    "destination_city",
+    "duration",
+    "days_left",
+    "stops_num",
+    "class_num"
+  ],
+  "notes": "Pipeline scikit-learn (preprocessor + model). Utiliser .predict() directement."
+}

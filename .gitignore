@@ -1,17 +1,8 @@
-# Python-generated files
+.venv/
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+.ipynb_checkpoints/
+.DS_Store
 
-# Virtual environments
-.venv
-test-FP.ipynb
-
-Clean_Dataset.csv
-
-artifacts/
-
-corrections
+# données (si tu ne veux pas pousser le dataset Kaggle)
+data/
+*.csv
