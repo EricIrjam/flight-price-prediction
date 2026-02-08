@@ -76,14 +76,35 @@ L’objectif est de construire un modèle de régression capable d’estimer le 
 
 ## 📈 Résultats
 
-| Modèle | RMSE | MAE | R² |
-|--------|------|------|------|
-| Linear Regression | 5234 | 4102 | 0.81 |
-| Random Forest | 3840 | 2950 | 0.89 |
-| Gradient Boosting | 3512 | 2701 | 0.91 |
-| **XGBoost (Best)** | **3321** | **2550** | **0.93** |
+Les modèles ont été évalués par **validation croisée (Cross-Validation)** à l’aide des métriques suivantes :
 
-> Le modèle XGBoost offre la meilleure performance avec un R² de 0.93.
+- **MAE** (Mean Absolute Error)
+- **RMSE** (Root Mean Squared Error)
+- **R²** (Coefficient de détermination)
+
+| Modèle | RMSE (CV) | MAE (CV) | R² (CV) |
+|--------|------------|------------|------------|
+| Linear Regression | 6809 | 4526 | 0.91 |
+| Ridge Regression | 6809 | 4526 | 0.91 |
+| Random Forest | **2791** | **1119** | **0.98** |
+| Dummy Regressor | 22696 | 19757 | ~0.00 |
+
+> 🎯 **Le RandomForestRegressor offre les meilleures performances**, avec un R² ≈ 0.98 et une MAE significativement plus faible que les modèles linéaires.
+
+---
+
+### 🔍 Analyse des résultats
+
+- Les modèles linéaires (**Linear Regression** et **Ridge**) présentent des performances similaires.
+- Le **DummyRegressor** confirme que le problème n’est pas trivial et que les modèles apprennent une structure réelle dans les données.
+- Le **Random Forest** capture efficacement les relations non linéaires et les interactions entre variables, ce qui explique son gain de performance significatif.
+
+---
+
+### 🏆 Modèle retenu
+
+Le **RandomForestRegressor** a été retenu comme modèle final du projet pour la prédiction des prix des billets d’avion.
+
 
 ---
 
@@ -101,7 +122,6 @@ L’objectif est de construire un modèle de régression capable d’estimer le 
 - Pandas
 - NumPy
 - Scikit-Learn
-- XGBoost
 - Matplotlib / Seaborn
 - Jupyter Notebook
 
