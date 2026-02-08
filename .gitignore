@@ -6,3 +6,11 @@ __pycache__/
 # données (si tu ne veux pas pousser le dataset Kaggle)
 data/
 *.csv
+
+# modèles / artifacts lourds
+artifacts/
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.onnx
